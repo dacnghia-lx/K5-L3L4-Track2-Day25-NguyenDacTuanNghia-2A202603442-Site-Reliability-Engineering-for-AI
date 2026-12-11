@@ -4,8 +4,8 @@
   "good_rate": 1.0,
   "ttft_ms": {
     "p50": 125.0,
-    "p95": 203.0,
-    "p99": 282.0
+    "p95": 188.0,
+    "p99": 250.0
   },
   "tpot_ms": {
     "p50": 8.55,
@@ -25,9 +25,9 @@
   "meta": {
     "scenario": "baseline",
     "seed": 25,
-    "policy_sha256": "1757254269a92043c5609aa8823e7aaf587b346d21094fdb56dce0026a4ff488",
+    "policy_sha256": "e6471d018180a045b7b66372f1fa4ed0904bea2b2be0fd500c818b8f2cecfa6c",
     "python": "3.12.10",
     "machine": "AMD64",
-    "finished_at": "2026-12-11T22:57:31+0700"
+    "finished_at": "2026-12-11T23:42:51+0700"
   }
 }
